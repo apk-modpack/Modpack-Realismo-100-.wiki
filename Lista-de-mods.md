@@ -23,6 +23,7 @@ Lista de Mods del Modpack Realismo 100%
 * GT++
 * GTProspector
 * GTTweaker
+* HelpFixer
 * IC2 Nuclear Control
 * Industrialcraft 2
 * Minetweaker 3
